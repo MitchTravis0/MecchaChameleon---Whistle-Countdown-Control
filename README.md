@@ -191,3 +191,7 @@ This is an unofficial, fan-made mod, not affiliated with or endorsed by the
 developer. It only rebalances the relative volume of two cues **you already hear**,
 so it gives no information other players lack, but it is still a third-party
 modification: run it in **private lobbies** and at your own risk.
+
+## See also
+
+- [Meccha Chameleon Atlas](https://mecchachameleon.art/) — Fan-maintained hide-spots reference, paint-match notes, and seeker counter-tips for the paint-based hide-and-seek game Meccha Chameleon. Unofficial, not affiliated with the developer.
